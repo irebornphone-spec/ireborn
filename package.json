@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  },
+  "scripts": {
+    "build": "npx tailwindcss -c tailwind.config.js -i ./src/tailwind.css -o ./public/styles.css --minify"
+  }
+}
